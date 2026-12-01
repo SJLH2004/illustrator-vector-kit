@@ -1,0 +1,7 @@
+numpy>=1.21
+pillow>=9.0
+
+# 可选依赖（按需自己装，核心脚本不 import 它们）
+# pypdfium2>=4.0        # 渲染 .ai 预览（PDF 兼容格式）
+# pytesseract>=0.3.13   # OCR 文字识别（另需 Tesseract 5.x 与 chi_sim 语言包）
+# pywin32>=306          # Windows 下驱动 Illustrator 的唯一 COM 通道

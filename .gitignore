@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 产物（示例与测试输出）
+*.ai
+*.jsx
+*.pdf
+_test_*.png
+_test_*_out.*
+example_map.*
+flow.*
+out.*
+traced.*
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log

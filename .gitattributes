@@ -1,0 +1,11 @@
+# 文本文件统一 LF；二进制保持二进制
+* text=auto eol=lf
+
+*.py text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+*.txt text eol=lf
+
+*.png binary
+*.jpg binary
+*.ai binary
