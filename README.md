@@ -12,6 +12,37 @@ Illustrator `.ai` file — real layers, real paths, real text frames, never merg
 
 ---
 
+### English overview
+
+Most "bitmap → vector" tools hand you an SVG or one merged blob. This toolkit drives
+Adobe Illustrator directly through ExtendScript, so the output is real document
+structure you can keep editing:
+
+- **Engine A — bitmap → vectors.** Quantise to ≤64 colours, trace closed boundaries,
+  simplify; one *named layer per colour*. Optional OCR turns text into **editable
+  text frames** (two-pass recognition for light-on-dark text, visual-line grouping,
+  ghost outlines removed).
+- **Engine B — description → layout.** A scene spec becomes `LAYERS`, emitted as
+  pure-ASCII ExtendScript and executed over COM. Ships a flowchart builder
+  (serpentine layout), a mind-map example and an SVG-fragment importer.
+
+The real value is [`references/pitfalls.md`](references/pitfalls.md): 15 hard-won
+rules — bezier handle mapping (get it backwards and every curve spirals),
+`PointType.CORNER` everywhere, ASCII-only JSX, foreground-document conflicts, stray
+artboards, the empty default layer, pywin32 enumeration being unreliable, OCR
+ghosting, and more.
+
+```bash
+pip install numpy pillow           # core
+python scripts/example_mindmap.py  # engine B: emits JSX (no Illustrator needed)
+python selftest.py                 # geometry, JSX emit, tracing — no Illustrator
+```
+
+The COM step (creating the actual `.ai`) needs Illustrator 2023 on Windows; everything
+else runs anywhere.
+
+---
+
 ## 它解决什么问题
 
 大多数「图片转矢量」工具给你一个 SVG 或者一张合并过的图形，在 Illustrator 里
