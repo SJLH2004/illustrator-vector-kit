@@ -1,6 +1,7 @@
 # illustrator-vector-kit
 
 [![CI](https://github.com/SJLH2004/illustrator-vector-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/SJLH2004/illustrator-vector-kit/actions/workflows/ci.yml)
+![CI coverage](https://img.shields.io/badge/CI-Linux%20%2B%20Windows-informational)
 ![Python](https://img.shields.io/badge/python-3.9%2B-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![Illustrator](https://img.shields.io/badge/Illustrator-2023-FF9A00)
