@@ -169,6 +169,13 @@ selftest.py                 不需要 Illustrator 的自测
 - [ae-mg-animation-kit](https://github.com/SJLH2004/ae-mg-animation-kit) —— After Effects 侧的 MG 动画生产线
 - [video-score-composer](https://github.com/SJLH2004/video-score-composer) —— 跟画面运动对齐的原创配乐
 
+## 媒体 / 字体依赖
+
+- 仓库**不包含**任何字体、图片、模型或音频素材
+- 文字识别（可选 OCR）依赖本机安装的 [Tesseract](https://github.com/tesseract-ocr/tesseract)（Apache-2.0），未随仓库分发
+- 生成的 `.ai` 使用本机已安装字体（宋体 / 华文中宋 / 黑体等 Windows 系统字体随系统授权，不可再分发）
+- 位图输入由用户提供
+
 ## 许可
 
 MIT —— 见 [LICENSE](LICENSE)。
